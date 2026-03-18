@@ -61,6 +61,3 @@ Detects objects like:
 - Train on custom datasets  
 - Improve UI/UX  
 - Convert into full-stack application  
-
-
-Give it a ⭐ on GitHub!
